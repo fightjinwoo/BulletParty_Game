@@ -464,7 +464,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: -9208935543152517839, guid: 338bc95ce4366e04c92f140e4c73a0ec, type: 2}
-  m_audioClip: {fileID: 8300000, guid: 3edbb6b6b1dcc8c439360f6714ec59f3, type: 3}
+  m_audioClip: {fileID: 0}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
@@ -577,8 +577,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e761a030e8b3790439f440b48aa52a37, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  volum: 0
   masterMixer: {fileID: 24100000, guid: 338bc95ce4366e04c92f140e4c73a0ec, type: 2}
+  sfxSource: {fileID: 411831015}
+  gunShot: {fileID: 0}
+  jump: {fileID: 0}
+  dash: {fileID: 0}
+  weaponChange: {fileID: 0}
+  volum: 0
 --- !u!114 &411831018
 MonoBehaviour:
   m_ObjectHideFlags: 0
